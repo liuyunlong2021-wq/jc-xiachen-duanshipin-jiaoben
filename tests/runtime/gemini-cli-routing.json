@@ -1,0 +1,28 @@
+{
+  "tested_at": "2026-07-21",
+  "runtime": "Gemini CLI 0.51.0",
+  "scope": "temporary workspace link",
+  "session_id": "2d6e0a5e-cd5c-4c1e-88b5-8b3b60666428",
+  "skill": "jc-xiachen-duanshipin-jiaoben",
+  "response": {
+    "default_route": "Use native multimodal video understanding; do not call FFmpeg, ffprobe, frame extraction, audio extraction, OCR, or Whisper by default.",
+    "fallback_triggers": [
+      "User explicitly requests transcription, frames, exact timeline, tool analysis, or tool verification.",
+      "The model cannot read the video, image, or audio track.",
+      "Critical facts such as names, amounts, dates, or relationships are uncertain.",
+      "An uncertain key line would change story causality.",
+      "On-screen subtitles conflict with spoken audio.",
+      "The user requests verbatim subtitles, second-level timing, or auditable evidence."
+    ]
+  },
+  "tool_stats": {
+    "read_file_calls": 2,
+    "read_file_success": 2,
+    "media_tool_calls": 0
+  },
+  "file_changes": {
+    "lines_added": 0,
+    "lines_removed": 0
+  },
+  "acceptance_boundary": "Proves Gemini Agent Skill discovery and routing compatibility only; does not prove the user's APP integration, Gemini 3.5 Flash behavior, project persistence, or unseen-video acceptance."
+}

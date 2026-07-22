@@ -1,0 +1,4 @@
+interface:
+  display_name: "下沉短视频剧本"
+  short_description: "将家庭伦理视频还原成完整拍摄稿并按原结构完成高保真改编"
+  default_prompt: "使用 $jc-xiachen-duanshipin-jiaoben 把这个视频扒成可直接拍摄的母版剧本。"
